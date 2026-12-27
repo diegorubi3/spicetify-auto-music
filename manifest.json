@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Auto Music Tab",
+    "description": "Automatically selects the Music tab on the Spotify Home screen on startup.",
+    "preview": "preview.png",
+    "main": "autoMusic.js",
+    "readme": "README.md",
+    "branch": "main",
+    "authors": [
+      {
+        "name": "DiegoRubi",
+        "url": "https://github.com/diegorubi3"
+      }
+    ],
+    "tags": ["home", "music", "startup", "filter"]
+  }
+]
