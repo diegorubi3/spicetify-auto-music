@@ -1,5 +1,7 @@
 # Auto Music Tab
 
+![Views](https://visitor-badge.laobi.icu/badge?page_id=diegorubi3.spicetify-auto-music)
+
 A simple Spicetify extension that automatically selects the **Music** filter chip on the Spotify Home screen upon startup.
 
 ## Features
